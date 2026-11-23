@@ -1,7 +1,7 @@
 {
   "name": "مسند",
   "url": "https://musnadye.com/",
-  "measuredAt": "2026-11-16T14:11:43.592Z",
+  "measuredAt": "2026-11-23T16:44:31.191Z",
   "results": {
     "mobile": {
       "scores": {
@@ -12,33 +12,33 @@
       },
       "metrics": {
         "lcp": {
-          "value": 1201.0100560050428,
-          "display": "1.2 s"
+          "value": 1354.009379545223,
+          "display": "1.4 s"
         },
         "cls": {
-          "value": 0.007601936798360327,
-          "display": "0.008"
+          "value": 0.006381883354784909,
+          "display": "0.006"
         },
         "tbt": {
-          "value": 34.5,
+          "value": 32,
           "display": "30 ms"
         },
         "fcp": {
-          "value": 942.0067040033618,
+          "value": 935.0053597401275,
           "display": "0.9 s"
         },
         "si": {
-          "value": 2914.801372994346,
-          "display": "2.9 s"
+          "value": 2071.9926298499227,
+          "display": "2.1 s"
         }
       },
       "field": null,
       "lighthouseVersion": "13.6.0",
-      "fetchTime": "2026-11-16T14:09:49.037Z",
+      "fetchTime": "2026-11-23T16:43:13.233Z",
       "finalUrl": "https://musnadye.com/",
       "samples": 3,
       "performanceSamples": [
-        100,
+        79,
         100,
         100
       ]
@@ -52,35 +52,35 @@
       },
       "metrics": {
         "lcp": {
-          "value": 705.0292134311189,
-          "display": "0.7 s"
+          "value": 374.00823259558456,
+          "display": "0.4 s"
         },
         "cls": {
-          "value": 0.010688126833413828,
-          "display": "0.011"
+          "value": 0.01259236706387278,
+          "display": "0.013"
         },
         "tbt": {
-          "value": 44,
-          "display": "40 ms"
+          "value": 0,
+          "display": "0 ms"
         },
         "fcp": {
-          "value": 272.009737810373,
+          "value": 264.00470434033406,
           "display": "0.3 s"
         },
         "si": {
-          "value": 775.3155409884528,
+          "value": 818.1922519131067,
           "display": "0.8 s"
         }
       },
       "field": null,
       "lighthouseVersion": "13.6.0",
-      "fetchTime": "2026-11-16T14:10:32.820Z",
+      "fetchTime": "2026-11-23T16:44:12.950Z",
       "finalUrl": "https://musnadye.com/",
       "samples": 3,
       "performanceSamples": [
         100,
         100,
-        84
+        100
       ]
     }
   }
