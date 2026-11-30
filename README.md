@@ -62,8 +62,8 @@ Arabic news and claim verification · Design and full-stack
 
 | | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
-| Mobile | **100** | **100** | **100** | **100** | 1.4 s | 0.006 | 30 ms |
-| Desktop | **100** | **100** | **100** | **100** | 0.4 s | 0.013 | 0 ms |
+| Mobile | **80** | **100** | **100** | **100** | 5.3 s | 0.006 | 40 ms |
+| Desktop | **100** | **100** | **100** | **100** | 0.6 s | 0.011 | 10 ms |
 
 ### قدس الإخبارية — [qudsn.co](https://qudsn.co/)
 
@@ -73,10 +73,10 @@ Palestinian news network — high-volume Arabic newsroom · Design and full-stac
 
 | | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
-| Mobile | **86** | **100** | **96** | **100** | 3.5 s | 0.001 | 140 ms |
-| Desktop | **98** | **97** | **96** | **100** | 0.9 s | 0 | 50 ms |
+| Mobile | **94** | **100** | **96** | **100** | 2.9 s | 0 | 30 ms |
+| Desktop | **99** | **100** | **96** | **100** | 0.7 s | 0 | 20 ms |
 
-Field data (real Chrome users, 28-day rolling): **FAST** — LCP 1.69 s · INP 95 ms · CLS 0.01.
+Field data (real Chrome users, 28-day rolling): **FAST** — LCP 1.78 s · INP 92 ms · CLS 0.01.
 
 ### Portfolio — [imsemoo.github.io](https://imsemoo.github.io/eslam-portfolio/)
 
@@ -86,10 +86,10 @@ This profile's own site, hand-written HTML and CSS · Design and front-end, my o
 
 | | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
-| Mobile | **93** | **100** | **100** | **100** | 2.7 s | 0 | 0 ms |
+| Mobile | **93** | **100** | **100** | **100** | 2.8 s | 0 | 10 ms |
 | Desktop | **100** | **100** | **100** | **100** | 0.5 s | 0.002 | 0 ms |
 
-<sub>Measured 23 November 2026 · Lighthouse 13.6.0 · [raw results](data/psi) · [workflow](.github/workflows/pagespeed.yml)</sub>
+<sub>Measured 30 November 2026 · Lighthouse 13.6.0 · [raw results](data/psi) · [workflow](.github/workflows/pagespeed.yml)</sub>
 <!-- PSI:END -->
 
 ---
