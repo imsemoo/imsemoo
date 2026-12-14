@@ -1,49 +1,9 @@
 {
   "name": "مسند",
   "url": "https://musnadye.com/",
-  "measuredAt": "2026-12-07T17:46:30.112Z",
+  "measuredAt": "2026-12-14T23:46:18.440Z",
   "results": {
     "mobile": {
-      "scores": {
-        "performance": 99,
-        "accessibility": 100,
-        "best-practices": 100,
-        "seo": 100
-      },
-      "metrics": {
-        "lcp": {
-          "value": 1522.5093869496366,
-          "display": "1.5 s"
-        },
-        "cls": {
-          "value": 0,
-          "display": "0"
-        },
-        "tbt": {
-          "value": 54.5,
-          "display": "50 ms"
-        },
-        "fcp": {
-          "value": 932.5046934748183,
-          "display": "0.9 s"
-        },
-        "si": {
-          "value": 3656.417763335423,
-          "display": "3.7 s"
-        }
-      },
-      "field": null,
-      "lighthouseVersion": "13.6.0",
-      "fetchTime": "2026-12-07T17:45:21.972Z",
-      "finalUrl": "https://musnadye.com/",
-      "samples": 3,
-      "performanceSamples": [
-        99,
-        99,
-        79
-      ]
-    },
-    "desktop": {
       "scores": {
         "performance": 100,
         "accessibility": 100,
@@ -52,35 +12,75 @@
       },
       "metrics": {
         "lcp": {
-          "value": 594.0344443002152,
-          "display": "0.6 s"
+          "value": 1351.0124925667146,
+          "display": "1.4 s"
         },
         "cls": {
-          "value": 0.010714586048623048,
-          "display": "0.011"
+          "value": 0.007601936798360327,
+          "display": "0.008"
         },
         "tbt": {
-          "value": 20.5,
-          "display": "20 ms"
+          "value": 7,
+          "display": "10 ms"
         },
         "fcp": {
-          "value": 263.5125252000783,
-          "display": "0.3 s"
+          "value": 1051.008923261939,
+          "display": "1.1 s"
         },
         "si": {
-          "value": 921.0275504951763,
-          "display": "0.9 s"
+          "value": 2559.235043985199,
+          "display": "2.6 s"
         }
       },
       "field": null,
-      "lighthouseVersion": "13.6.0",
-      "fetchTime": "2026-12-07T17:46:02.990Z",
+      "lighthouseVersion": "13.8.0",
+      "fetchTime": "2026-12-14T23:45:13.769Z",
       "finalUrl": "https://musnadye.com/",
       "samples": 3,
       "performanceSamples": [
         100,
         100,
         100
+      ]
+    },
+    "desktop": {
+      "scores": {
+        "performance": 99,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "lcp": {
+          "value": 450.0188246367577,
+          "display": "0.5 s"
+        },
+        "cls": {
+          "value": 0.010502000937119014,
+          "display": "0.011"
+        },
+        "tbt": {
+          "value": 32,
+          "display": "30 ms"
+        },
+        "fcp": {
+          "value": 281.01176539797353,
+          "display": "0.3 s"
+        },
+        "si": {
+          "value": 1213.7567749087225,
+          "display": "1.2 s"
+        }
+      },
+      "field": null,
+      "lighthouseVersion": "13.8.0",
+      "fetchTime": "2026-12-14T23:45:35.043Z",
+      "finalUrl": "https://musnadye.com/",
+      "samples": 3,
+      "performanceSamples": [
+        99,
+        100,
+        99
       ]
     }
   }

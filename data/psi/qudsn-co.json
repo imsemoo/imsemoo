@@ -1,51 +1,51 @@
 {
   "name": "قدس الإخبارية",
   "url": "https://qudsn.co/",
-  "measuredAt": "2026-12-07T17:48:45.931Z",
+  "measuredAt": "2026-12-14T23:48:15.088Z",
   "results": {
     "mobile": {
       "scores": {
         "performance": 93,
         "accessibility": 100,
         "best-practices": 96,
-        "seo": 100
+        "seo": 92
       },
       "metrics": {
         "lcp": {
-          "value": 2861.0075814931133,
-          "display": "2.9 s"
+          "value": 2630.508311707492,
+          "display": "2.6 s"
         },
         "cls": {
           "value": 0,
           "display": "0"
         },
         "tbt": {
-          "value": 92.49999999999955,
-          "display": "90 ms"
+          "value": 76.5,
+          "display": "80 ms"
         },
         "fcp": {
-          "value": 1201.5026758210988,
-          "display": "1.2 s"
+          "value": 1842.700734666452,
+          "display": "1.8 s"
         },
         "si": {
-          "value": 3407.571105266428,
-          "display": "3.4 s"
+          "value": 4052.4818651095848,
+          "display": "4.1 s"
         }
       },
       "field": {
         "overall": "FAST",
-        "lcp_ms": 1804,
-        "inp_ms": 94,
-        "cls": 1
+        "lcp_ms": 1861,
+        "inp_ms": 96,
+        "cls": 0
       },
-      "lighthouseVersion": "13.6.0",
-      "fetchTime": "2026-12-07T17:46:32.274Z",
+      "lighthouseVersion": "13.8.0",
+      "fetchTime": "2026-12-14T23:46:51.290Z",
       "finalUrl": "https://qudsn.co/",
       "samples": 3,
       "performanceSamples": [
+        81,
         93,
-        87,
-        94
+        93
       ]
     },
     "desktop": {
@@ -57,38 +57,38 @@
       },
       "metrics": {
         "lcp": {
-          "value": 742.0099822886125,
-          "display": "0.7 s"
+          "value": 521.0078348298198,
+          "display": "0.5 s"
         },
         "cls": {
-          "value": 0.003029155821539117,
-          "display": "0.003"
+          "value": 0.0001266833264539335,
+          "display": "0"
         },
         "tbt": {
-          "value": 75.49999999999977,
-          "display": "80 ms"
+          "value": 28.499999999999886,
+          "display": "30 ms"
         },
         "fcp": {
-          "value": 328.0030249359432,
+          "value": 337.00427354353803,
           "display": "0.3 s"
         },
         "si": {
-          "value": 1004.0412660194235,
-          "display": "1.0 s"
+          "value": 1162.808960023655,
+          "display": "1.2 s"
         }
       },
       "field": {
         "overall": "FAST",
-        "lcp_ms": 1128,
-        "inp_ms": 115,
+        "lcp_ms": 1150,
+        "inp_ms": 146,
         "cls": 0
       },
-      "lighthouseVersion": "13.6.0",
-      "fetchTime": "2026-12-07T17:48:00.820Z",
+      "lighthouseVersion": "13.8.0",
+      "fetchTime": "2026-12-14T23:47:56.731Z",
       "finalUrl": "https://qudsn.co/",
       "samples": 3,
       "performanceSamples": [
-        98,
+        100,
         99,
         99
       ]

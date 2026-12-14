@@ -1,46 +1,46 @@
 {
   "name": "Portfolio",
   "url": "https://imsemoo.github.io/eslam-portfolio/",
-  "measuredAt": "2026-12-07T17:50:18.084Z",
+  "measuredAt": "2026-12-14T23:49:19.696Z",
   "results": {
     "mobile": {
       "scores": {
-        "performance": 94,
+        "performance": 99,
         "accessibility": 100,
         "best-practices": 100,
         "seo": 100
       },
       "metrics": {
         "lcp": {
-          "value": 2718.1959278630716,
-          "display": "2.7 s"
+          "value": 1952,
+          "display": "2.0 s"
         },
         "cls": {
-          "value": 0,
+          "value": 0.0003925575680356223,
           "display": "0"
         },
         "tbt": {
-          "value": 10,
-          "display": "10 ms"
+          "value": 0,
+          "display": "0 ms"
         },
         "fcp": {
-          "value": 1137.5,
+          "value": 1123,
           "display": "1.1 s"
         },
         "si": {
-          "value": 4296.7608527703405,
-          "display": "4.3 s"
+          "value": 1489.7088035762567,
+          "display": "1.5 s"
         }
       },
       "field": null,
-      "lighthouseVersion": "13.6.0",
-      "fetchTime": "2026-12-07T17:49:09.390Z",
+      "lighthouseVersion": "13.8.0",
+      "fetchTime": "2026-12-14T23:48:16.820Z",
       "finalUrl": "https://imsemoo.github.io/eslam-portfolio/",
       "samples": 3,
       "performanceSamples": [
-        94,
-        94,
-        96
+        99,
+        99,
+        99
       ]
     },
     "desktop": {
@@ -52,29 +52,29 @@
       },
       "metrics": {
         "lcp": {
-          "value": 616.6959279717254,
-          "display": "0.6 s"
+          "value": 474,
+          "display": "0.5 s"
         },
         "cls": {
           "value": 0.0018108003890666188,
           "display": "0.002"
         },
         "tbt": {
-          "value": 0,
-          "display": "0 ms"
+          "value": 7.5,
+          "display": "10 ms"
         },
         "fcp": {
-          "value": 340,
-          "display": "0.3 s"
+          "value": 387,
+          "display": "0.4 s"
         },
         "si": {
-          "value": 542.1097871943259,
-          "display": "0.5 s"
+          "value": 684.9923970856867,
+          "display": "0.7 s"
         }
       },
       "field": null,
-      "lighthouseVersion": "13.6.0",
-      "fetchTime": "2026-12-07T17:49:47.025Z",
+      "lighthouseVersion": "13.8.0",
+      "fetchTime": "2026-12-14T23:49:01.923Z",
       "finalUrl": "https://imsemoo.github.io/eslam-portfolio/",
       "samples": 3,
       "performanceSamples": [

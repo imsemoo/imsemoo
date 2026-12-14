@@ -62,8 +62,8 @@ Arabic news and claim verification · Design and full-stack
 
 | | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
-| Mobile | **99** | **100** | **100** | **100** | 1.5 s | 0 | 50 ms |
-| Desktop | **100** | **100** | **100** | **100** | 0.6 s | 0.011 | 20 ms |
+| Mobile | **100** | **100** | **100** | **100** | 1.4 s | 0.008 | 10 ms |
+| Desktop | **99** | **100** | **100** | **100** | 0.5 s | 0.011 | 30 ms |
 
 ### قدس الإخبارية — [qudsn.co](https://qudsn.co/)
 
@@ -73,10 +73,10 @@ Palestinian news network — high-volume Arabic newsroom · Design and full-stac
 
 | | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
-| Mobile | **93** | **100** | **96** | **100** | 2.9 s | 0 | 90 ms |
-| Desktop | **99** | **100** | **96** | **100** | 0.7 s | 0.003 | 80 ms |
+| Mobile | **93** | **100** | **96** | **92** | 2.6 s | 0 | 80 ms |
+| Desktop | **99** | **100** | **96** | **100** | 0.5 s | 0 | 30 ms |
 
-Field data (real Chrome users, 28-day rolling): **FAST** — LCP 1.80 s · INP 94 ms · CLS 0.01.
+Field data (real Chrome users, 28-day rolling): **FAST** — LCP 1.86 s · INP 96 ms · CLS 0.00.
 
 ### Portfolio — [imsemoo.github.io](https://imsemoo.github.io/eslam-portfolio/)
 
@@ -86,10 +86,10 @@ This profile's own site, hand-written HTML and CSS · Design and front-end, my o
 
 | | Performance | Accessibility | Best practices | SEO | LCP | CLS | TBT |
 |---|---|---|---|---|---|---|---|
-| Mobile | **94** | **100** | **100** | **100** | 2.7 s | 0 | 10 ms |
-| Desktop | **100** | **100** | **100** | **100** | 0.6 s | 0.002 | 0 ms |
+| Mobile | **99** | **100** | **100** | **100** | 2.0 s | 0 | 0 ms |
+| Desktop | **100** | **100** | **100** | **100** | 0.5 s | 0.002 | 10 ms |
 
-<sub>Measured 7 December 2026 · Lighthouse 13.6.0 · [raw results](data/psi) · [workflow](.github/workflows/pagespeed.yml)</sub>
+<sub>Measured 14 December 2026 · Lighthouse 13.8.0 · [raw results](data/psi) · [workflow](.github/workflows/pagespeed.yml)</sub>
 <!-- PSI:END -->
 
 ---
